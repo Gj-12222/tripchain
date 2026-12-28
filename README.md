@@ -1,2 +1,5 @@
+本项目为个人出行规划与订单匹配策略研究用途，不提供代抢服务。使用自动化工具可能违反平台用户协议，请自行评估账号风险。
+
 # tripchain
-Chain Didi Hitch orders into one continuous trip — from a start time/place to an end time/place, minimizing empty legs.
+
+行程链 —— 给定起点与终点的时空约束，把顺风车订单拼成一条尽量不空载的连续行程。
